@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:wp="http://wordpress.org/export/1.2/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel><title>Synthetic demo</title>
+<item><title>Migration example</title><link>https://example.test/migration</link><wp:post_id>1</wp:post_id><wp:post_name>migration</wp:post_name><wp:post_type>post</wp:post_type><wp:status>publish</wp:status><content:encoded><![CDATA[<p>A fictional article.</p><img alt="Sample" src="/media/sample.png">]]></content:encoded></item>
+</channel></rss>
