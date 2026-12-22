@@ -1,0 +1,13 @@
+---
+// Copy entries.json into this Astro project's src/data/ before building.
+import entries from '../../data/entries.json';
+export function getStaticPaths() {
+  return entries.map(entry => ({ params: { slug: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8" /><meta name="viewport" content="width=device-width" /><title>{entry.title}</title></head>
+  <body><main><article><h1>{entry.title}</h1><div set:html={entry.html} /></article></main></body>
+</html>
